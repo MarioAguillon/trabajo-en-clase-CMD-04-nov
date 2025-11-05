@@ -1,0 +1,102 @@
+console.log(Hola mundo)
+// --- VALORES DE LA OPERACIÓN ---
+const numero1 = 25;
+const numero2 = 5;
+const operacion = 'multiplicacion'; // Puedes cambiar a 'suma', 'resta', o 'division'
+// ------------------------------
+
+let resultado;
+
+// Lógica de cálculo
+if (operacion === 'suma') {
+    resultado = numero1 + numero2;
+} else if (operacion === 'resta') {
+    resultado = numero1 - numero2;
+} else if (operacion === 'multiplicacion') {
+    resultado = numero1 * numero2;
+} else if (operacion === 'division') {
+    if (numero2 === 0) {
+        resultado = 'Error: División por cero no permitida';
+    } else {
+        resultado = numero1 / numero2;
+    }
+} else {
+    resultado = 'Error: Operación no válida';
+}
+
+// Imprimir el resultado en la consola
+console.log(`\n**🔢 Operación a realizar:** ${numero1} ${operacion} ${numero2}`);
+console.log(`**✅ Resultado:** ${resultado}\n`);
+.Help
+//* switch*//
+
+
+let diaDeSemana = 4;
+let nombreDia;
+
+switch (diaDeSemana){
+
+    case 1:
+         nombreDia = "Lunes";
+         break;
+
+    case 2 :
+        nombreDia = "Martes";
+        break;
+
+    case 3 :
+    nombreDia = "Miercoles";
+    break;
+
+    case 4 :
+    nombreDia = "Jueves";
+    break;
+
+     case 5 :
+    nombreDia = "viernes";
+    break;
+
+     case 6 :
+    nombreDia = "Sabado";
+    break;
+
+    case 7 :
+    nombreDia = "Domingo";
+    break;
+
+    default :
+
+nombreDia = "dia es inválido:"
+
+}
+
+console.log("El día de la semana es:", nombreDia);
+// Animales
+
+let animales = ["Perro", "vaca", "Caballo", "Gato", "Gallina"];
+
+for (let animal of animales) {
+  console.log(`animal : ${animal}`);
+}
+let num1 = 5;
+let num2 = 6;
+
+
+console.log("division", num1 / num2);
+let salon = 20;
+
+if (salon >= 18){
+    console.log("es mayor de edad");
+}
+else{
+    console.log("es menor de edad");
+}
+/* let nombre = "Jose";
+var nombre = "Luis";*/
+
+const nombre = "Luis";
+
+console.log(nombre);
+
+
+console.log("multiplicacion", num1 * num2);
